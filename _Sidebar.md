@@ -13,3 +13,8 @@
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Daily-Scrum#day-3---2024-01-04-%EB%AA%A9">2024-01-04 Day 3</li>
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Daily-Scrum#day-4---2024-01-05-%EA%B8%88">2024-01-05 Day 4</li>
   </ul>
+<h2> 📋 Convention </h2>
+  <ul>
+   <li><a href="">Naming Convention</li>
+   <li><a href="">Git Convention</li>
+  </ul>
