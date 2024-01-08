@@ -18,12 +18,14 @@
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-0-%E2%80%90-Daily-Scrum#day-3---2024-01-04-%EB%AA%A9">2024-01-04 Day 3</li>
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-0-%E2%80%90-Daily-Scrum#day-4---2024-01-05-%EA%B8%88">2024-01-05 Day 4</li>
   </ul>
+ </details>
+ <details>
   <summary>
   Week 1
+  </summary>
   <ul>
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-1-%E2%80%90-Daily-Scrum#day-1---2024-01-08-%EC%9B%94">2024-01-08 Day 1</a></li>
   </ul>
-  </summary>
  </details>
 <h2> 📋 Convention </h2>
   <ul>
