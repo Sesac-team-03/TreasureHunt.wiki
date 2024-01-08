@@ -10,7 +10,7 @@
 <h2> 📅 Daily Scrum </h2>
  <details>
   <summary>
-   Week 1
+   Week 0
   </summary>
   <ul>
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Daily-Scrum#day-1---2024-01-02-%ED%99%94">2024-01-02 Day 1</li>
