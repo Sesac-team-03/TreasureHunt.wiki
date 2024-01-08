@@ -1,3 +1,8 @@
+<h2> 🪙 프로젝트
+  <ul>
+   <li><a href="https://docs.google.com/spreadsheets/d/1BbMyuZJly8daSCeUYK4QNs_vgUDZWBX4RJJc4dlavEU/edit?hl=ko#gid=0">기능 명세서</li>
+   <li><a href="https://www.figma.com/file/3XBmwS2xUByrBV63vZgLgB/%EB%B3%B4%EB%AC%BC%EC%B0%BE%EA%B8%B0?type=design&node-id=0-1&mode=design&t=N7scnVO4mNPgIUaM-0">디자인 명세서</li>
+  </ul>
 <h2> 🔔 Ground Rule </h2>
   <ul>
     <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%94%94-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">팀 그라운드 룰</a></li>
