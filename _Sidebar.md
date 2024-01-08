@@ -16,6 +16,6 @@
  </details>
 <h2> 📋 Convention </h2>
   <ul>
-   <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%8B-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98">Naming Convention</li>
-   <li><a href="">Git Convention</li>
+   <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%8B-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98">네이밍 컨벤션</li>
+   <li><a href="">Git 컨벤</li>
   </ul>
