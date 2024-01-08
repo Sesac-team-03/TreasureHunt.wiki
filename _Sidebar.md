@@ -1,4 +1,4 @@
-<h2> 🪙 프로젝트 </h2>
+<h2> 🪙 Project </h2>
   <ul>
    <li><a href="https://docs.google.com/spreadsheets/d/1BbMyuZJly8daSCeUYK4QNs_vgUDZWBX4RJJc4dlavEU/edit?hl=ko#gid=0">기능 명세서</li>
    <li><a href="https://www.figma.com/file/3XBmwS2xUByrBV63vZgLgB/%EB%B3%B4%EB%AC%BC%EC%B0%BE%EA%B8%B0?type=design&node-id=0-1&mode=design&t=N7scnVO4mNPgIUaM-0">디자인 명세서</li>
