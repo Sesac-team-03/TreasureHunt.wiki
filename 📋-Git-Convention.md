@@ -13,9 +13,9 @@
 | docs | 프로젝트 문서 관련 |
 
 ## 브랜치 컨벤션
-- `main`-`release`-`develop`-`feature` 브랜치 사용
+- `main`--`develop`-`feature`-`release` 브랜치 사용
 
   - `main` 브랜치는 초기 상태
   - `develop` 브랜치는 기능 구현한 브랜치의 내용을 병합 시킬 브랜치로 사용한다.
-  - `release` 브랜치는 배포를 위한 브랜치를 말한다.
   - `feature` 브랜치는 기능 구현을 담당하는 브랜치를 말한다
+  - `release` 브랜치는 배포를 위한 브랜치를 말한다.
