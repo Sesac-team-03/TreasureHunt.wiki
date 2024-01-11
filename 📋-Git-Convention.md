@@ -7,6 +7,7 @@
 | add | 파일 추가 |
 | move | 파일 이동 |
 | remove | 파일 삭제 |
+| rename | 파일 이름 변경 |
 | reformat | 코드 포맷팅 |
 | build | 의존성 및 라이브러리 추가 |
 | test | 테스트 코드 관련 |
