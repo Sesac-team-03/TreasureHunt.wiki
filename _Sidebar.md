@@ -24,7 +24,7 @@
   Week 1
   </summary>
   <ul>
-   <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-1-%E2%80%90-Daily-Scrum#day-1---2024-01-08-%EC%9B%94">2024-01-08 Day 1</a></li>
+   <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-1-%E2%80%90-Daily-Scrum#day-1---2024-01-08-%EC%9B%94">2024-01-08 Day 1</li>
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-1-%E2%80%90-Daily-Scrum#day-2---2024-01-09-%ED%99%94">2024-01-09 Day 2</li>
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-1-%E2%80%90-Daily-Scrum#day-3---2024-01-10-%EC%88%98">2024-01-10 Day 3</li>
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-1-%E2%80%90-Daily-Scrum#day-4---2024-01-11-%EC%88%98>2024-01-11 Day 4</li>
