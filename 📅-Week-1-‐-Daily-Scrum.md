@@ -44,6 +44,7 @@
   - 다음주 일정 정하기 (프로젝트에 TODO 목록으로 옮겨놓음)
   - 데이터베이스 구조 정하기 
 <img src="https://github.com/Sesac-team-03/TreasureHunt/assets/83435602/ef435a3d-d3fe-4573-88c1-1e49919793d2" width="500" height="500"/>
+
 - 팀원 작업
   - 김정근: 지도 화면 mvvm 패턴 적용
   - 김주한: 기록 추가/수정 화면 PR 제출
