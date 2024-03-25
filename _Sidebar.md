@@ -78,6 +78,16 @@
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-5-%E2%80%90-Daily-Scrum#day-4---2024-02-08-%EB%AA%A9">2024-02-08 Day 4</li>
   </ul>
  </details>
+ <details>
+  <summary>
+  Week 6
+  </summary>
+  <ul>
+   <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-6-%E2%80%90-Daily-Scrum#day-1---2024-02-12-%EC%9B%94">2024-02-12 Day 1</li>
+   <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-6-%E2%80%90-Daily-Scrum#day-2---2024-02-13-%ED%99%94">2024-02-13 Day 2</li>
+   <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-6-%E2%80%90-Daily-Scrum#day-3---2024-02-14-%EC%88%98">2024-02-14 Day 3</li>
+   <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%85-Week-6-%E2%80%90-Daily-Scrum#day-4---2024-02-15-%EB%AA%A9">2024-02-15 Day 4</li>
+ </details>
 <h2> 📋 Convention </h2>
   <ul>
    <li><a href="https://github.com/Sesac-team-03/TreasureHunt/wiki/%F0%9F%93%8B-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98">네이밍 컨벤션</li>
