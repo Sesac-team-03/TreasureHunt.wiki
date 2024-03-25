@@ -28,7 +28,7 @@
 - 공동 작업
   - 최종 발표 리허설
   - 최종 발표
-  - 최종 발표 자료 링크: 
+  - 최종 발표 자료 링크: https://docs.google.com/presentation/d/1_JhtSikoUEPl3cjkhmgwpPsmwAcRB7vS0i6VzNLs1NU/edit#slide=id.g2b8fefac98a_3_1253
   - 최종 발표에 대한 심사위원 피드백
     - 예외 처리 이슈를 좀 더 생각하고 개선해야 한다.
     - 보일러 플레이트 코드를 줄여야 한다.
